@@ -1,4 +1,4 @@
-## ¡Hola, soy Alfredo Coddou! 👋
+## ¡Hola, soy Agustín Coddou! 👋
 ### Estudiante de Ingeniería Forestal
 Facultad de Agronomía y Sistemas Naturales
 Pontificia Universidad Católica de Chile - PUC
