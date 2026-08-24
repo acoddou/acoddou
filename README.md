@@ -50,6 +50,9 @@ Análisis espaciotemporal de la productividad primaria del bosque esclerófilo e
 Desarrolle una **ShinyApp** para análisis y visualización de datos ambientales, modelo para predecir el Punto de Marchitez Permanente (PWP) y la Capacidad de Campo (FC).
 [![Shinyapps.io](https://img.shields.io/badge/Shinyapps.io-Online-green)](https://acoddou.shinyapps.io/fc_pwp_chile/)  
 
+---
+📄 [Mi CV]([link-al-pdf](https://github.com/acoddou/acoddou/blob/main/Agustin_Coddou_CV_2026.pdf)).
+
 
 
 
