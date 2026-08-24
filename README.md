@@ -1,5 +1,5 @@
 ## ¡Hola, soy Agustín Coddou! 👋
-### Soy Ingeniero Forestal de la Pontificia Universidad Católica de Chile 
+### Ingeniero Forestal de la Pontificia Universidad Católica de Chile 
 
 ---
 [![CV](https://img.shields.io/badge/Mi_CV-PDF-EA4335?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/acoddou/acoddou/blob/main/Agustin_Coddou_CV_2026.pdf) 
@@ -12,9 +12,9 @@
 
 
 ## 🌱 Acerca de mí  
-Soy estudiante de **Ingeniería Forestal** en la Pontificia Universidad Católica de Chile, apasionado por los **Sistemas de Información Geográfica**. 
+Soy **Ingeniero Forestal** de la Pontificia Universidad Católica de Chile, apasionado por los **Sistemas de Información Geográfica** y la **Acción Climática**. 
 
-Llevo cinco años en la **International Forestry Students Association** [IFSA](https://ifsa.net/), Terminé mi posición de **Representante Regional de Latinoamerica** recientemente. En IFSA colaboro con estudiantes y porfesionales para generar proyectos de impacto en la gestion de los recursos naturales.
+Llevo seis años en la **International Forestry Students Association** [IFSA](https://ifsa.net/), Terminé mi posición de **Representante Regional de Latinoamérica** recientemente. En IFSA colaboro con estudiantes y profesionales para generar proyectos de impacto en la gestión de los recursos naturales.
 
 Me interesa el análisis espacial y el desarrollo de soluciones aplicadas con herramientas de **SIG** y visualización atractiva de datos.
 
