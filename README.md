@@ -2,14 +2,12 @@
 ### Ingeniero Forestal de la Pontificia Universidad Católica de Chile 
 
 ---
-[![CV](https://img.shields.io/badge/Mi_CV-PDF-EA4335?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/acoddou/acoddou/blob/main/Agustin_Coddou_CV_2026.pdf) 
----
 ## 📫 Conéctate conmigo  
-[![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/acoddou)
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agustin-coddou)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/acoddoud/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agustin.coddou@ifsa.net)
-
+[![Github](...)](https://github.com/acoddou)
+[![Linkedin](...)](https://www.linkedin.com/in/agustin-coddou)
+[![Instagram](...)](https://www.instagram.com/acoddoud/)
+[![Gmail](...)](mailto:agustin.coddou@ifsa.net)
+[![CV](https://img.shields.io/badge/Mi_CV-PDF-EA4335?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/acoddou/acoddou/blob/main/Agustin_Coddou_CV_2026.pdf)
 
 ## 🌱 Acerca de mí  
 Soy **Ingeniero Forestal** de la Pontificia Universidad Católica de Chile, apasionado por los **Sistemas de Información Geográfica** y la **Acción Climática**. 
