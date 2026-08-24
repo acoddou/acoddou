@@ -2,8 +2,7 @@
 ### Soy Ingeniero Forestal de la Pontificia Universidad Católica de Chile 
 
 ---
-📄 [Mi CV](https://github.com/acoddou/acoddou/blob/main/Agustin_Coddou_CV_2026.pdf).
-
+[![CV](https://img.shields.io/badge/Mi_CV-PDF-EA4335?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/acoddou/acoddou/blob/main/Agustin_Coddou_CV_2026.pdf) 
 ---
 ## 📫 Conéctate conmigo  
 [![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/acoddou)
